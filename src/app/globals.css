@@ -157,6 +157,60 @@ a:focus-visible {
   color: var(--ink-2);
 }
 
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+}
+
+/* Compact menu, shown only on narrow screens */
+.mobile-menu {
+  display: none;
+}
+
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.menu-panel {
+  position: absolute;
+  top: calc(100% - 8px);
+  left: 16px;
+  right: 16px;
+  z-index: 20;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgb(0 0 0 / 0.18);
+}
+
+.menu-panel a {
+  display: block;
+  padding: 12px 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  color: var(--ink);
+}
+
+.menu-panel a:hover {
+  background: var(--ground);
+  text-decoration: none;
+}
+
 .site-nav a.btn-outline-accent {
   padding: 10px 18px;
   border: 1px solid var(--accent);
@@ -819,6 +873,33 @@ a:focus-visible {
 
   .cv-label-long {
     display: none;
+  }
+
+  .site-nav .nav-links {
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+}
+
+/* Below this width the six links no longer fit on one row: use the compact menu */
+@media (max-width: 439px) {
+  .site-nav .nav-links {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .mobile-menu .menu-toggle {
+    position: absolute;
+    top: 17px;
+    right: 68px;
+  }
+
+  .site-nav a.btn-outline-accent {
+    right: 120px;
   }
 }
 
