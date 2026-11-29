@@ -7,7 +7,7 @@ export const profile = {
   tagline:
     "AI/ML & full-stack engineer building intelligent systems with patience and precision.",
   intro:
-    "I build LLM agents, RAG pipelines and monitored ML models — and the full-stack products that put them into production. Backend engineer on the Tasheh app, first place at the Pink AI Hackathon 2026.",
+    "I build LLM agents, RAG pipelines and monitored ML models — and the full-stack products that put them into production. Founder of Aurynix, backend engineer on the Tasheh app, first place at the Pink AI Hackathon 2026.",
   meta: "Ramallah, Palestine · Open to remote & on-site · Arabic (native) · English (professional)",
   email: "yazansedih@gmail.com",
   cvUrl: null as string | null, // CV hidden for now; add a PDF without the phone number to public/ and set its path here
@@ -17,6 +17,8 @@ export const profile = {
     { label: "GitHub", href: "https://github.com/yazansedih" },
     { label: "LeetCode", href: "https://leetcode.com/u/yazansedih/" },
     { label: "DataCamp", href: "https://www.datacamp.com/portfolio/yazansedih" },
+    { label: "YouTube", href: "https://www.youtube.com/@aurynixdev" },
+    { label: "Aurynix", href: "https://aurynix.dev" },
   ] satisfies Link[],
 };
 
@@ -55,7 +57,7 @@ export const projects: Project[] = [
       "Score blends fit from my Apex ML model with intent from Gemini, which reads Arabic or English messages for budget, authority, need and timeline — every signal backed by a quote from the lead's own words",
       "Won/Lost outcomes flow back to Apex against its original prediction, so the model can be measured on real deals without leakage",
       "Prompt-injection protection, contact details stripped before the LLM, and a keyword fallback when Gemini is down",
-      "Transactional outbox and HMAC-signed n8n webhooks; 600+ API tests and a Playwright browser test on every PR",
+      "Transactional outbox and HMAC-signed n8n webhooks; 850+ automated tests (API, dashboard, end-to-end) on every PR; 6 services in 1 GiB of RAM",
     ],
     stack: "FastAPI · PostgreSQL · Redis · Gemini · n8n · Next.js · Docker",
     images: [
@@ -63,8 +65,8 @@ export const projects: Project[] = [
       { src: "/aurynix-pulse-lead.png", width: 1818, height: 944, alt: "Aurynix Pulse lead page with quoted BANT signals" },
     ],
     links: [
-      { label: "Live demo →", href: "https://aurynix-pulse.duckdns.org/" },
-      { label: "Watch the 2-min video →", href: null },
+      { label: "Live demo →", href: "https://pulse.aurynix.dev" },
+      { label: "Watch the 2-min video →", href: "https://www.youtube.com/watch?v=jSmEGuHFO04" },
     ],
   },
   {
@@ -77,10 +79,12 @@ export const projects: Project[] = [
       { value: "43%", label: "of buyers found in the top 20% of leads" },
       { value: "2.2×", label: "better than random ordering" },
     ],
-    stack: "Python · Scikit-learn · FastAPI · Postgres · Docker · GitHub Actions",
+    stack: "Python · Scikit-learn · MLflow · FastAPI · Postgres · Docker · GitHub Actions",
     images: [{ src: "/aurynix-apex.png", width: 1821, height: 943, alt: "Aurynix Apex lead scoring demo" }],
     links: [
-      { label: "Live demo →", href: "https://aurynix-apex-demo.onrender.com/" },
+      { label: "Live demo →", href: "https://apex.aurynix.dev" },
+      { label: "Watch the video →", href: "https://www.youtube.com/watch?v=Yim9E3j5gbE" },
+      { label: "View repository →", href: "https://github.com/Aurynix/aurynix-apex" },
     ],
   },
   {
@@ -90,14 +94,16 @@ export const projects: Project[] = [
     summary:
       "A multi-agent assistant built with FastAPI and LangGraph that routes work between research, email and calendar agents — with a human approval gate before any irreversible Gmail or Calendar action.",
     highlights: [
-      "RAG pipeline on Qdrant + FastEmbed with heading-aware chunking, OCR fallback and source/page citations",
-      "Regex-first supervisor routing with LLM fallback; async ingestion through a Redis worker queue",
+      "RAG pipeline on Qdrant with Gemini embeddings, heading-aware chunking, OCR fallback and source/page citations",
+      "Regex-first supervisor routing with LLM fallback; moved from AWS to a $0/month single-service deploy",
       "OAuth 2.0 with PKCE, AES-256-GCM token encryption and refresh-token rotation",
     ],
-    stack: "FastAPI · LangGraph · Next.js · TypeScript · Qdrant · Docker",
+    stack: "FastAPI · LangGraph · Groq · Next.js · TypeScript · Qdrant · Docker",
     images: [{ src: "/aurynix-nexus.png", width: 1891, height: 938, alt: "Aurynix Nexus dashboard" }],
     links: [
-      { label: "Live demo →", href: "https://aurynix-nexus-web.vercel.app/" },
+      { label: "Live demo →", href: "https://nexus.aurynix.dev" },
+      { label: "Watch the video →", href: "https://www.youtube.com/watch?v=qbmkI5PwSzs" },
+      { label: "View repository →", href: "https://github.com/Aurynix/aurynix-nexus-web" },
       { label: "Read case study →", href: null },
     ],
   },
@@ -161,7 +167,17 @@ export const projects: Project[] = [
   },
 ];
 
-export const experience = [
+export type ExperienceItem = { period: string; role: string; company: string; href?: string; description: string };
+
+export const experience: ExperienceItem[] = [
+  {
+    period: "Aug 2026 — Present",
+    role: "Founder",
+    company: "Aurynix",
+    href: "https://aurynix.dev",
+    description:
+      "Building a line of production AI products (Pulse, Nexus, Apex) and the Aurynix YouTube channel, home of The Data Journey, a free Arabic data series. Remote.",
+  },
   {
     period: "Nov 2025 — Present",
     role: "Freelance Backend Developer",
@@ -186,12 +202,12 @@ export const experience = [
 ];
 
 export const skills = [
-  { group: "AI / LLM", items: "LangGraph, LangChain, RAG, LLM APIs, Prompt Engineering, Hugging Face Transformers, AraBERT" },
+  { group: "AI / LLM", items: "LangGraph, LangChain, RAG, LLM APIs, Gemini, Groq, Prompt Engineering, Hugging Face Transformers" },
   { group: "Machine Learning", items: "Scikit-learn, TensorFlow, Pandas, NumPy, Feature Engineering, MLflow, Jupyter" },
-  { group: "Backend", items: "Node.js, Express, FastAPI, ASP.NET Core, REST API design, JWT, OAuth 2.0, RBAC, Zod" },
+  { group: "Backend", items: "Node.js, Express, FastAPI, ASP.NET Core, REST API design, JWT, OAuth 2.0, RBAC, Zod, n8n, Telegram Bot API" },
   { group: "Data", items: "PostgreSQL, Prisma, MySQL, SQL Server, MongoDB, Redis, Qdrant" },
   { group: "Frontend", items: "React, Next.js, TypeScript, HTML, CSS" },
-  { group: "DevOps & Quality", items: "Docker, GitHub Actions, OpenTelemetry, Prometheus, Sentry, Jest, Supertest, Swagger/OpenAPI" },
+  { group: "DevOps & Quality", items: "Docker, GitHub Actions, Jest, Supertest, Swagger/OpenAPI" },
 ];
 
 export const recommendation = {
@@ -214,5 +230,16 @@ export const education: EducationItem[] = [
     href: "https://drive.google.com/file/d/1LbhsYGHiVWxsJNQ0aLja1aQFYRCoUc1p/view?usp=sharing",
     linkLabel: "View certificate →",
   },
-  { period: "2025 — Present", title: "Data Science & AI Scholarship", place: "DataCamp × Gaza Sky Geeks" },
+  { period: "Sep 2025 — Present", title: "Data Science & AI Scholarship", place: "DataCamp × Gaza Sky Geeks" },
 ];
+
+export const teaching = {
+  title: "The Data Journey",
+  titleArabic: "رحلة البيانات",
+  summary:
+    "A free Arabic video series that takes beginners from data analyst to data engineer, built around one real project on the Olist e-commerce dataset (~100K orders). New episodes every Sunday and Thursday.",
+  links: [
+    { label: "Watch the series →", href: "https://www.youtube.com/playlist?list=PLCrS4DddAVoc" },
+    { label: "Subscribe →", href: "https://www.youtube.com/@aurynixdev?sub_confirmation=1" },
+  ] satisfies Link[],
+};

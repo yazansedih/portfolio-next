@@ -4,7 +4,7 @@ export function Footer() {
   return (
     <>
       <footer className="container site-footer">
-        <span>© 2026 {profile.name} | Palestine - West Bank</span>
+        <span>© 2026 {profile.name} | Ramallah, Palestine</span>
       </footer>
       <div className="strip" aria-hidden="true" />
     </>
