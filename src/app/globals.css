@@ -391,6 +391,37 @@ a:focus-visible {
   line-height: 1.1;
 }
 
+/* Teaching & content */
+.teaching-card {
+  max-width: 760px;
+  padding: 32px;
+  background: var(--ground);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.teaching-card h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.teaching-arabic {
+  unicode-bidi: isolate;
+  color: var(--accent);
+}
+
+.teaching-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
 /* Work */
 .featured {
   display: flex;

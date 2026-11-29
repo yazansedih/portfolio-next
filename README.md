@@ -6,7 +6,7 @@ Live: https://yazansedih.duckdns.org/
 
 ## Features
 
-- Single page with sections for focus areas, selected work, experience, skills, education and contact
+- Single page with sections for focus areas, selected work, experience, skills, education, teaching & content, and contact
 - Featured project card with a screenshot, picked by one setting in the content file
 - Light and dark mode that follows the system setting, with a toggle that remembers the choice
 - Optional downloadable CV and a generated link-preview image for LinkedIn, WhatsApp and Slack

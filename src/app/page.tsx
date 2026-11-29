@@ -7,6 +7,7 @@ import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { PipelineRail } from "@/components/PipelineRail";
 import { Skills } from "@/components/Skills";
+import { Teaching } from "@/components/Teaching";
 import { Work } from "@/components/Work";
 
 export default function Home() {
@@ -22,6 +23,7 @@ export default function Home() {
         <Experience />
         <Skills />
         <Education />
+        <Teaching />
         <Contact />
       </main>
       <Footer />

@@ -8,6 +8,7 @@ const stages = [
   { id: "experience", label: "experience" },
   { id: "skills", label: "skills" },
   { id: "education", label: "education" },
+  { id: "content", label: "content" },
   { id: "contact", label: "deploy" },
 ];
 
