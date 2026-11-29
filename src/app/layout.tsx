@@ -17,6 +17,8 @@ const newsreader = Newsreader({
 });
 
 export const metadata: Metadata = {
+  // Base for absolute URLs in metadata, e.g. the link-preview image.
+  metadataBase: new URL("https://yazansedih.aurynix.dev"),
   title: "Yazan Al-Sedih — AI/ML & Full-Stack Engineer",
   description:
     "Portfolio of Yazan Al-Sedih: LLM agents, RAG pipelines, monitored ML models and the full-stack products behind them.",
