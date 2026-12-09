@@ -121,10 +121,19 @@ a:focus-visible {
   font-size: 15px;
 }
 
-/* Checkered tatreez-style strip */
-.strip {
-  height: 14px;
-  background: repeating-conic-gradient(var(--fill) 0 25%, transparent 0 50%) 0 0 / 14px 14px;
+/* Tatreez stitch band (same tile as aurynix.dev): burgundy "X", then one ink stitch */
+.stitch-band {
+  display: block;
+  width: 100%;
+  height: 16px;
+}
+
+.stitch-accent {
+  fill: var(--fill);
+}
+
+.stitch-ink {
+  fill: var(--ink);
 }
 
 /* Header */
