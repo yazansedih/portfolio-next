@@ -7,13 +7,14 @@ import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { PipelineRail } from "@/components/PipelineRail";
 import { Skills } from "@/components/Skills";
+import { StitchBand } from "@/components/ui/StitchBand";
 import { Teaching } from "@/components/Teaching";
 import { Work } from "@/components/Work";
 
 export default function Home() {
   return (
     <>
-      <div className="strip" aria-hidden="true" />
+      <StitchBand />
       <Header />
       <main className="page">
         <PipelineRail />
